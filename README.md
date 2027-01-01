@@ -1,2 +1,2 @@
-# isaacceopixelart-collab.github.io
-Website of TOB Mobile: privacy policy and account deletion
+# TOB Mobile website
+Privacy policy, account deletion and app-ads.txt. Public: never put game files, keys or passwords here.
